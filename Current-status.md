@@ -1,0 +1,81 @@
+The 'version' column indicates the tag with the last modification. 
+
+WIP = Work In Progress. 
+
+There are 5 sections: General, Geometry, Physics, Source, Actors. 
+
+---- 
+
+
+| General| version | com |
+|----------|--|--|
+| time slicing | 0.2.3 | Working,  see [test006_runs.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test006_runs.py#L73)
+| rnd engine | 0.2.3 | only MersenneTwister, auto or fixed seed [test004_simple.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test004_simple.py#L29)
+| qt visu | 0.2.3 | ok osx ; on Linux, only with develop install, not with pip :warning: 
+| log during running | WIP | with 'ftm' lib, see [log function](https://github.com/dsarrut/gam-g4/blob/master/gam_g4/gam_lib/GamHelpers.txx)
+| convert macros  | | TODO (convert old GATE macro to new python-gate ?)
+
+---- 
+
+| Geometry| version | com |
+|----------|--|--|
+| Basics volumes | 0.2.3 | Box, Cons, Polyhedra, Sphere, Trap, Tubs [doc](https://gam-gate.readthedocs.io/en/latest/user_guide.html#volumes) and [code](https://github.com/dsarrut/gam-gate/tree/master/gam_gate/geometry)|
+| Materials | 0.2.3| `add_material_database('./data/GateMaterials.db')` see [test007_volumes.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test007_volumes.py)
+| Voxelized volumes | 0.2.3 | Read from mhd, generic pixel value to material conversion. See [test009_voxels.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test009_voxels.py)
+| Boolean vol | 0.2.3 | Working. See [test016_bool_volumes.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test016_bool_volumes.py).
+| STL vol| | not yet
+
+
+----
+| Physics| version | com |
+|----------|--|--|
+| G4 phys lists | 0.2.3 | Working. See [test013_phys_lists_1.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_1.py)
+| ion decay | 0.2.3 | Working. See [test013_phys_lists_3.py L16](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L16)
+| production cuts | 0.2.3 | Working. See [test013_phys_lists_3.py L20](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test013_phys_lists_3.py#L20)
+| other cuts | | TODO
+| biased cross section | | TODO
+| split, Russian Roulette || TODO ; available with G4 macros : [test019_linac_phsp_base.py L95](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test019_linac_phsp_base.py#L95)
+| entanglement || TODO
+| optical || TODO
+| polarization || TODO
+| DNA, bio || TODO
+
+
+----
+| Source| version | com |
+|----------|--|--|
+| Generic (simple) | 0.2.3 | See [test010_generic_source.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test010_generic_source.py)
+| Voxelized | 0.2.3 | See [test021_voxel_source.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test021_voxel_source.py)
+| activity half life | 0.2.3 | See [test022_half_life.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test022_half_life.py)
+| e- F18 spectra | 0.2.3 | First version [test018_pet.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test018_pet.py)
+| gamma back-to-back || TODO 
+| other e- spectra || TODO
+| analytic Y90 || TODO
+| source motion || TODO
+| source confine | 0.2.3 | See [test010_generic_source_confine.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test010_generic_source_confine.py)
+| GAN source || TODO
+
+
+----
+| Actors (scorers)| version | com |
+|----------|--|--|
+| SimulationStatisticsActor | 0.2.3 | [test004_simulation_stats_actor.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test004_simulation_stats_actor.py)
+| DoseActor | 0.2.3 | Basic version (with uncertainty), [test008_dose_actor.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test008_dose_actor.py)
+| multiple attach | 0.2.3 | Actors can be triggered from several volumes [test025_hits_collection.py L90](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test025_hits_collection.py#L90)
+| PhaseSpaceActor |0.2.3| Started, WIP [test019_linac_phsp_base.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test019_linac_phsp_base.py) ; to be merged with HitsCollection ?
+| HitsCollectionActor |0.2.3| Started, WIP. [test025_hits_collection.py](https://gitlab.in2p3.fr/opengamgate/gam-tests/-/blob/master/src/test025_hits_collection.py)
+| Digitizer || TODO
+| LETActor || TODO
+| TLEActor || TODO (TLE, seTLE, vpgTLE)
+| ARFActor || TODO
+| FFDActor || TODO
+
+
+
+----
+| Misc | version | com |
+|----------|--|--|
+| Link with RTK | | TODO
+| Link with Castor | | TODO
+
+
