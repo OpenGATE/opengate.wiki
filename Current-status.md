@@ -64,7 +64,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | multiple attach | 0.2.3 | Actors can be triggered from several volumes [test025_hits_collection.py L94](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test025_hits_collection.py#L94)
 | PhaseSpaceActor |0.2.3| Started, WIP [test019_linac_phsp_base.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test019_linac_phsp_base.py) ; to be merged with HitsCollection ?
 | HitsCollectionActor |0.2.3| Started, WIP. [test025_hits_collection.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test025_hits_collection.py)
-| Digitizer || TODO
+| Digitizer | 0.2.4 | Started: HitsCollectionActor, HitsAdderActor, HitsEnergyWindowActor, HitsProjectionActor
 | LETActor || TODO
 | TLEActor || TODO (TLE, seTLE, vpgTLE)
 | ARFActor || TODO
