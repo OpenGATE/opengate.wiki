@@ -10,7 +10,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | General| version | com |
 |----------|--|--|
 | time slicing | 0.2.3 | Working,  see [test006_runs.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test006_runs.py#L73)
-| rnd engine | 0.2.3 | only MersenneTwister, auto or fixed seed [test004_simple.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test004_simple.py#L33)
+| rnd engine | 0.2.4 |MixMax and MersenneTwister, auto or fixed seed [test004_simple.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test004_simple.py#L33)
 | qt visu | 0.2.3 | ok osx ; on Linux, only with develop install, not with pip :warning: 
 | log during running | WIP | with 'ftm' lib, see [log function](https://github.com/OpenGATE/gam-g4/blob/master/gam_g4/gam_lib/GamHelpers.txx)
 | convert macros  | | TODO (convert old GATE macro to new python-gate ?)
@@ -23,7 +23,8 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | Materials | 0.2.3| `add_material_database('./data/GateMaterials.db')` see [test007_volumes.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test007_volumes.py)
 | Voxelized volumes | 0.2.3 | Read from mhd, generic pixel value to material conversion. See [test009_voxels.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test009_voxels.py)
 | Boolean vol | 0.2.3 | Working. See [test016_bool_volumes.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test016_bool_volumes.py).
-| STL vol| | not yet
+| STL vol| | not yet |
+| repeater | 0.2.4 | See [test017](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test017_repeater.py) and [spect collimator](https://github.com/OpenGATE/gam-gate/blob/master/contrib/gam_ge_nm670_spect.py#L165)
 
 
 ----
@@ -56,6 +57,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | GAN source || TODO
 
 
+
 ----
 | Actors (scorers)| version | com |
 |----------|--|--|
@@ -69,7 +71,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | TLEActor || TODO (TLE, seTLE, vpgTLE)
 | ARFActor || TODO
 | FFDActor || TODO
-
+| Acceptance Angle | 0.2.4 | Prevent to generate particle oustide a given acceptance angle, see [test028-4](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test028_ge_nm670_spect_4.py)
 
 
 ----
