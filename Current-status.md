@@ -48,11 +48,11 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | Generic (simple) | 0.2.3 | See [test010_generic_source.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test010_generic_source.py)
 | Voxelized | 0.2.3 | See [test021_voxel_source.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test021_voxel_source.py)
 | activity half life | 0.2.3 | See [test022_half_life.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test022_half_life.py)
-| e- F18 spectra | 0.2.3 | First version [test018_pet.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test018_pet.py)
+| e+ F18 spectra | 0.2.3 | First version [test018_pet.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test018_pet.py)
 | gamma back-to-back || TODO 
-| other e- spectra || TODO
+| other e+ spectra | 0.3.4 | Done, see [test031](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test031_beta%2B_spectrum.py)
 | analytic Y90 || TODO
-| source motion || TODO
+| source motion | 0.3.4 | to be checked when attached to a volume
 | source confine | 0.2.3 | See [test010_generic_source_confine.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test010_generic_source_confine.py)
 | GAN source || TODO
 
@@ -67,11 +67,12 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | PhaseSpaceActor |0.2.3| Started, WIP [test019_linac_phsp_base.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test019_linac_phsp_base.py) ; to be merged with HitsCollection ?
 | HitsCollectionActor |0.2.3| Started, WIP. [test025_hits_collection.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test025_hits_collection.py)
 | Digitizer | 0.2.4 | Started: HitsCollectionActor, HitsAdderActor, HitsEnergyWindowActor, HitsProjectionActor
+| MotionVolume | 0.3.4 | Done, see [test030](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test030_dose_motion.py) 
 | LETActor || TODO
 | TLEActor || TODO (TLE, seTLE, vpgTLE)
 | ARFActor || TODO
 | FFDActor || TODO
-| Acceptance Angle | 0.2.4 | Prevent to generate particle oustide a given acceptance angle, see [test028-4](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test028_ge_nm670_spect_4.py)
+| Acceptance Angle | 0.2.4 | Prevent to generate particle oustide a given acceptance angle, see [test028-4](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test028_ge_nm670_spect_4.py), also [test033](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test033_rotation_spect_aa.py)
 
 
 ----
