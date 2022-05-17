@@ -54,7 +54,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | analytic Y90 || TODO
 | source motion | 0.3.4 | to be checked when attached to a volume
 | source confine | 0.2.3 | See [test010_generic_source_confine.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test010_generic_source_confine.py)
-| GAN source Linac | >0.3.4 | test034_gan_phsp_linac.py
+| GAN source Linac | >0.3.4 | [test034_gan_phsp_linac.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test034_gan_phsp_linac.py)
 | GAN source SPECT |  | TODO
 | GAN source PET |  | TODO
 
