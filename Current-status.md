@@ -82,5 +82,6 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 |----------|--|--|
 | Link with RTK | | TODO
 | Link with Castor | | TODO
+| Link with STIR | | TODO
 
 
