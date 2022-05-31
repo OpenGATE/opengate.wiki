@@ -23,7 +23,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | Materials | 0.2.3| `add_material_database('./data/GateMaterials.db')` see [test007_volumes.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test007_volumes.py)
 | Voxelized volumes | 0.2.3 | Read from mhd, generic pixel value to material conversion. See [test009_voxels.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test009_voxels.py)
 | Boolean vol | 0.2.3 | Working. See [test016_bool_volumes.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test016_bool_volumes.py). Warning origin coord system
-| STL vol| | not yet |
+| STL vol| | TODO |
 | repeater | 0.2.4 | See [test017](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test017_repeater.py) and [spect collimator](https://github.com/OpenGATE/gam-gate/blob/master/contrib/gam_ge_nm670_spect.py#L165)
 
 
