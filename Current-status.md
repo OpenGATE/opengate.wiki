@@ -57,9 +57,9 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | source confine | 0.2.3 | See [test010_generic_source_confine.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test010_generic_source_confine.py)
 | phsp source | | TODO
 | proton PBS source || TODO
-| GAN source Linac | >0.3.4 | [test034_gan_phsp_linac.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test034_gan_phsp_linac.py)
-| GAN source SPECT |  | TODO
-| GAN source PET |  | TODO
+| GAN source Linac | 0.3.4 | [test034_gan_phsp_linac.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test034_gan_phsp_linac.py)
+| GAN source SPECT | 0.4 | First version [test038_gan_phsp_spect_gan.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test038_gan_phsp_spect_gan.py)
+| GAN source PET | 0.4 | First version [test040_gan_phsp_pet_gan.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test040_gan_phsp_pet_gan.py)
 
 
 
@@ -78,6 +78,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | ARFActor || TODO
 | FFDActor || TODO
 | Acceptance Angle | 0.2.4 | Prevent to generate particle oustide a given acceptance angle, see [test028-4](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test028_ge_nm670_spect_4.py), also [test033](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test033_rotation_spect_aa.py)
+| Filters | 0.4 |ParticleFilter (t013, t023, t031 ...), KineticEnergyFilter (see test040)
 
 
 ----
