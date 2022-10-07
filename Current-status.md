@@ -68,6 +68,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 |----------|--|--|
 | SimulationStatisticsActor | 0.2.3 | [test004_simulation_stats_actor.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test004_simulation_stats_actor.py)
 | DoseActor | 0.2.3 | Basic version (with uncertainty), [test008_dose_actor.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test008_dose_actor.py)
+| DoseByRegion | | TODO
 | multiple attach | 0.2.3 | Actors can be triggered from several volumes [test025_hits_collection.py L94](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test025_hits_collection.py#L94)
 | PhaseSpaceActor |0.2.3| Started, WIP [test019_linac_phsp_base.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test019_linac_phsp_base.py) 
 | HitsCollectionActor |0.2.3| Started, WIP. [test025_hits_collection.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test025_hits_collection.py)
