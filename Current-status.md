@@ -56,6 +56,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | source motion | 0.3.4 | to be checked when attached to a volume
 | source confine | 0.2.3 | See [test010_generic_source_confine.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test010_generic_source_confine.py)
 | phsp source | | TODO
+| proton pencil PBS source | 0.7.1 | (test044)[https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test044_pbs.py]
 | proton PBS source || TODO
 | GAN source Linac | 0.3.4 | [test034_gan_phsp_linac.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test034_gan_phsp_linac.py)
 | GAN source SPECT | 0.4 | First version [test038_gan_phsp_spect_gan.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test038_gan_phsp_spect_gan.py)
@@ -76,7 +77,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | MotionVolume | 0.3.4 | Done, see [test030](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test030_dose_motion.py) 
 | LETActor || TODO
 | TLEActor || TODO (TLE, seTLE, vpgTLE)
-| ARFActor || 0.7.1 | See [test043](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test043_garf.py)
+| ARFActor | 0.7.1 | See [test043](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test043_garf.py)
 | FFDActor || TODO
 | Acceptance Angle | 0.2.4 | Prevent to generate particle outside a given acceptance angle, see [test028-4](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test028_ge_nm670_spect_4.py), also [test033](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test033_rotation_spect_aa.py)
 | Filters | 0.4 |ParticleFilter (t013, t023, t031 ...), KineticEnergyFilter (see test040)
