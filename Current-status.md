@@ -76,9 +76,9 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | MotionVolume | 0.3.4 | Done, see [test030](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test030_dose_motion.py) 
 | LETActor || TODO
 | TLEActor || TODO (TLE, seTLE, vpgTLE)
-| ARFActor || TODO
+| ARFActor || 0.7.1 | See [test043](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test043_garf.py)
 | FFDActor || TODO
-| Acceptance Angle | 0.2.4 | Prevent to generate particle oustide a given acceptance angle, see [test028-4](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test028_ge_nm670_spect_4.py), also [test033](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test033_rotation_spect_aa.py)
+| Acceptance Angle | 0.2.4 | Prevent to generate particle outside a given acceptance angle, see [test028-4](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test028_ge_nm670_spect_4.py), also [test033](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test033_rotation_spect_aa.py)
 | Filters | 0.4 |ParticleFilter (t013, t023, t031 ...), KineticEnergyFilter (see test040)
 
 
