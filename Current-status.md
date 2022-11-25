@@ -56,7 +56,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | source motion | 0.3.4 | to be checked when attached to a volume
 | source confine | 0.2.3 | See [test010_generic_source_confine.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test010_generic_source_confine.py)
 | phsp source | | TODO
-| proton pencil PBS source | 0.7.1 | (test044)[https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test044_pbs.py]
+| proton pencil PBS source | 0.7.1 | [test044](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test044_pbs.py)
 | proton PBS source | | TODO
 | GAN source Linac | 0.3.4 | [test034_gan_phsp_linac.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test034_gan_phsp_linac.py)
 | GAN source SPECT | 0.4 | First version [test038_gan_phsp_spect_gan.py](https://github.com/OpenGATE/gam-gate/blob/master/gam_tests/src/test038_gan_phsp_spect_gan.py)
