@@ -12,7 +12,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | time slicing | 0.2.3 | Working,  see [test006_runs.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test006_runs.py#L73)
 | rnd engine | 0.2.4 |MixMax and MersenneTwister, auto or fixed seed [test004_simple.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test004_simple.py#L33)
 | qt visu | 0.2.3 | ok osx ; on Linux, only with develop install, not with pip :warning: 
-| log during running | WIP | with 'ftm' lib, see [log function](https://github.com/OpenGATE/opengate/blob/master/core/opengate_core/GamHelpers.txx)
+| log during running | 0.7.3 | with 'ftm' lib, see [log function](https://github.com/OpenGATE/opengate/blob/master/core/opengate_core/GamHelpers.txx)
 | convert macros  | | convert old GATE macro to new python-gate ?
 
 ---- 
@@ -48,7 +48,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 |----------|--|--|
 | Generic (simple) | 0.2.3 | See [test010_generic_source.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test010_generic_source.py)
 | Voxelized | 0.2.3 | See [test021_voxel_source.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test021_voxel_source.py)
-| activity half life | 0.2.3 | See [test022_half_life.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test022_half_life.py)
+| activity half-life | 0.2.3 | See [test022_half_life.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test022_half_life.py)
 | e+ F18 spectra | 0.2.3 | First version [test018_pet.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test018_pet.py)
 | gamma back-to-back | | TODO 
 | other e+ spectra | 0.3.4 | Done, see [test031](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test031_beta%2B_spectrum.py)
@@ -75,7 +75,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | HitsCollectionActor |0.2.3| Started, WIP. [test025_hits_collection.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test025_hits_collection.py)
 | Digitizer | 0.7.1 | Started: HitsCollectionActor, DigitizerAdderActor, DigitizerReadoutActor, DigitizerEnergyWindowActor, DigitizerProjectionActor, tests 0.25, 028, 037
 | MotionVolume | 0.3.4 | Done, see [test030](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test030_dose_motion.py) 
-| LETActor || TODO
+| LETActor | 0.7.3 | Done, see [test050](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test050_let_actor_letd.py)
 | TLEActor || TODO (TLE, seTLE, vpgTLE)
 | ARFActor | 0.7.1 | See [test043](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test043_garf.py)
 | FFDActor || TODO
