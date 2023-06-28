@@ -33,7 +33,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | G4 phys lists | 0.2.3 | Working. See [test013_phys_lists_1.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test013_phys_lists_1.py)
 | ion decay | 0.2.3 | Working. See [test013_phys_lists_3.py L20](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test013_phys_lists_3.py#L20)
 | production cuts | 0.2.3 | Working. See [test013_phys_lists_3.py L24](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test013_phys_lists_3.py#L24)
-| other cuts | | TODO
+| other cuts | 10beta04 | WIP, [test013_phys_lists_5.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test013_phys_lists_5.py)
 | biased cross section | | TODO
 | split, Russian Roulette || TODO ; available with G4 macros : [test019_linac_phsp_helpers.py L99](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test019_linac_phsp_helpers.py#L99)
 | entanglement || TODO
@@ -55,7 +55,7 @@ There are 5 sections: General, Geometry, Physics, Source, Actors.
 | analytic Y90 | | TODO
 | source motion | 0.3.4 | to be checked when attached to a volume
 | source confine | 0.2.3 | See [test010_generic_source_confine.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test010_generic_source_confine.py)
-| phsp source | | TODO
+| phsp source | 10beta04 | [test019 phsp source](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test019_linac_phsp_source.py)
 | proton pencil PBS source | 0.7.1 | [test044](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test044_pbs.py)
 | proton PBS source | | TODO
 | GAN source Linac | 0.3.4 | [test034_gan_phsp_linac.py](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test034_gan_phsp_linac.py)
