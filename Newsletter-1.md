@@ -19,4 +19,6 @@ Here are some highlights of what's happening with Gate10:
 Gate10 introduces the Geant4 feature known as [parallel worlds](https://geant4-userdoc.web.cern.ch/UsersGuides/ForApplicationDeveloper/html/Detector/parallelWorld.html), allowing you to create isolated copies of detector geometries and particle tracks within your simulations. This capability enables you to model different experimental conditions or scenarios simultaneously without interference. For instance, this can be interesting for SPECT imaging when voxelized volumes intersect detectors. Detectors and voxelized volumes can exist in two separate "worlds," with particles in the intersection considered only in the detector. You can explore this feature with our test example in [test057](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test054_parallel_geometry.py)).  
   
 As always, your feedback is crucial to us. Please don't hesitate to reach out with any questions, suggestions, or comments.  
-Thank you for your continued support and contributions.  
+Thank you for your continued support and contributions.
+
+2023/09/08
