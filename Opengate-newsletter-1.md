@@ -1,4 +1,3 @@
-# Opengate newsletter
 
 We are pleased to provide you with an update on the progress of Gate10. While Gate 9.3 continues to serve your needs, we have been hard at work shaping the future with Gate10. Although we don't have a fixed release date yet, we're steadily moving forward through successive beta versions, with the current one being 10.0beta03. This beta version is already quite usable, with our team using it extensively, but please be aware that some API changes may still occur.
 
