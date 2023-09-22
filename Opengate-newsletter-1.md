@@ -1,4 +1,4 @@
-We are pleased to provide you with an update on the progress of Gate10. While Gate 9.3 continues to serve your needs, we have been hard at work shaping the future with Gate10. Although we don't have a fixed release date yet, we're steadily moving forward through successive beta versions, with the current one being 10.0beta03. This beta version is already quite usable, with our team using it extensively, but please be aware that some API changes may still occur.
+We are pleased to provide you with an update on the progress of Gate10. While Gate 9.3 continues to serve your needs, we have been hard at work shaping the future with Gate10. Although we don't have a fixed release date yet, we're steadily moving forward through successive beta versions, with the current one being 10.0beta03. This beta version is already quite usable (our team uses it extensively), but please be aware that some API changes may still occur.
 
 
 ### 1 - Installation
@@ -7,7 +7,7 @@ We are pleased to provide you with an update on the progress of Gate10. While Ga
 * And for developers: [here](https://opengate-python.readthedocs.io/en/latest/developer_guide.html#installation-for-developers)
 * The documentation is https://opengate-python.readthedocs.io
 
-The user version `pip install --pre opengate` is still much behind the developer version. It will updated soon. 
+The user version `pip install --pre opengate` is still much behind the developer version. It will be updated soon. 
 
 The developer version is harder to install but we recommend you to start with it while the code is still fast evolving. 
 
