@@ -17,6 +17,8 @@ Or use the [developer version](https://opengate-python.readthedocs.io/en/latest/
 
 ### Focus on "IEC 6 spheres NEMA phantom description"
 
+![IEC 6 shperes](https://gitlab.in2p3.fr/opengamgate/gam_tests_data/-/raw/master/NEMA-IEC-body-phantom-containing-six-spheres-26.png?ref_type=heads)
+
 In the "contrib" folder, you will find a simple function that allows you to include a complete analytical description of the popular IEC 6 spheres phantom often used for PET or SPECT investigations. It is easy to use: a simple function with only two required parameters, the main Simulation object and a name. The resulting object is a volume that can be positioned as wanted. Options are available to change the 6 spheres' order. In addition to the volume, there is another function that creates an activity source from the spheres and, if needed, the background.
 
     from opengate.contrib.phantoms.nemaiec import add_iec_phantom, add_spheres_sources, add_background_source
