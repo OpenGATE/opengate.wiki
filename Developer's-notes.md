@@ -14,3 +14,5 @@
 
 ## Consolidate refactored volumes
 * remove unnecessary warning in RepeatParametrisedVolume (issue #279)
+* in ImageVolume: dump also sorted LUT if a label image is requested so the user can associate labels and materials. 
+* option in ImageVolume to assign origin and rotation in an inout image as translation and rotation to the ImageVolume object 
