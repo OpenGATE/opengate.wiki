@@ -11,6 +11,7 @@
 * Consolidate: Simulation user API and rename geometry_manager
 * Retrieving repeated volumes of detailed information (position etc), once built. Important for PET design
 * Consolidate subprocess system: handle subprocessing in Simulation class (rather than engine)
+* Material manager: unified way to create/read/define materials
 
 
 ## Consolidate refactored volumes
