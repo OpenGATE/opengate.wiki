@@ -1,6 +1,6 @@
 
 # Current (priority)
-* (todo next): Simulation as a json file (geometry and physics only)
+* (now): Simulation as a json file (geometry and physics only)
 * ~~(now): Volume refactoring~~ [#250](https://github.com/OpenGATE/opengate/pull/250)
 
 
