@@ -22,3 +22,4 @@
 * The "translation" parameter in the context of repeated volumes should be renamed because it interferes with the common parameter "translation" of volumes. Something like "spacing" would be better I think. 
 * Similarly, the "offset" and "offset_nb" parameters are strange. In my understanding, this is more like a nested repetition, or block repetition. In that case, the name might be revisited. To be checked. 
 * SolidBase.get_solid_info() should better be a property rather than a method
+* Fix wrong wiggly lines under attributes in pyCharm
