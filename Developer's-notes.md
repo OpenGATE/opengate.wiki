@@ -1,7 +1,7 @@
 
 # Current (priority)
 * (todo next): Simulation as a json file
-* ~~(now): Volume refactoring~~ Done
+* ~~(now): Volume refactoring~~ https://github.com/OpenGATE/opengate/pull/250
 
 
 # Next steps:
