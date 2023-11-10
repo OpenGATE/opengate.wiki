@@ -1,7 +1,7 @@
 
 # Current (priority)
-* (now): Volume refactoring
 * (todo next): Simulation as a json file
+* ~~(now): Volume refactoring~~ Done
 
 
 # Next steps:
