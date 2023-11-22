@@ -1,6 +1,7 @@
 
 # Current (priority)
 * (now): volume consolidation
+* next priority : refactor engines/managers
 * ~~(now): Simulation as a json file (geometry and physics only)~~ [#281](https://github.com/OpenGATE/opengate/pull/281)
 * ~~(now): Volume refactoring~~ [#250](https://github.com/OpenGATE/opengate/pull/250)
 
