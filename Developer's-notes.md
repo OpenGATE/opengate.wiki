@@ -1,14 +1,16 @@
 
 # Current (priority)
-* (now): Simulation as a json file (geometry and physics only)
+* (now): consolidation
+* ~~(now): Simulation as a json file (geometry and physics only)~~
 * ~~(now): Volume refactoring~~ [#250](https://github.com/OpenGATE/opengate/pull/250)
 
 
 # Next steps:
 * visualisation of voxelized volume with 3D slices
+* materials https://github.com/OpenGATE/opengate/issues/282
 * Refactor sources
 * Refactor actors
-* Update MT with windows (wait PR json) 
+* Update MT with windows(wait PR json) 
 * Consolidate: Simulation user API and rename geometry_manager
 * Retrieving repeated volumes of detailed information (position etc), once built. Important for PET design
 * Consolidate subprocess system: handle subprocessing in Simulation class (rather than engine)
