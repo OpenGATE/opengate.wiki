@@ -35,3 +35,4 @@
 * refactored actors and sources
 * full json dump
 * complete Windows version, including MT
+* User guide
