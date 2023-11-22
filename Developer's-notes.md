@@ -7,7 +7,7 @@
 
 # Next steps:
 * visualisation of voxelized volume with 3D slices
-* materials https://github.com/OpenGATE/opengate/issues/282
+* materials [#282]
 * Refactor sources
 * Refactor actors
 * Update MT with windows(wait PR json) 
