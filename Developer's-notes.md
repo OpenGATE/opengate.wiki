@@ -1,13 +1,13 @@
 
 # Current (priority)
-* (now): consolidation
+* (now): volume consolidation
 * ~~(now): Simulation as a json file (geometry and physics only)~~
 * ~~(now): Volume refactoring~~ [#250](https://github.com/OpenGATE/opengate/pull/250)
 
 
 # Next steps:
 * visualisation of voxelized volume with 3D slices
-* materials [#282]
+* materials Issue [[#282]](https://github.com/OpenGATE/opengate/issues/282)
 * Refactor sources
 * Refactor actors
 * Update MT with windows(wait PR json) 
