@@ -27,3 +27,11 @@
 * Similarly, the "offset" and "offset_nb" parameters are strange. In my understanding, this is more like a nested repetition, or block repetition. In that case, the name might be revisited. To be checked. 
 * SolidBase.get_solid_info() should better be a property rather than a method
 * Fix wrong wiggly lines under attributes in pyCharm
+
+# Needed for first non-beta version: 
+
+* visualization of voxelized volumes
+* engine structure: separate from managers
+* refactored actors and sources
+* full json dump
+* complete Windows version, including MT
