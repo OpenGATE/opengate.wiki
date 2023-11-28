@@ -12,7 +12,7 @@ Here are some changes (in Monte Carlo ... uh ... random order):
 
 All mentioned tests are in https://github.com/OpenGATE/opengate/tree/master/opengate/tests/src
 
-There is a new beta version 10.0beta05: 
+There is a new beta version 10.0beta06: 
 
 `pip install --upgrade --pre opengate`
 
