@@ -36,13 +36,19 @@ crystal.set_production_cut("electron", 0.1 * mm)
 
 To enable Optical physics, material property tables must be stored separately from the material database. This separation allows for easier modification of properties without altering the material database itself. In Gate 10, a default file named OpticalProperties.xml is used, located in the opengate/data folder. Users can specify a custom file by using:
 
-
+```python
+# Users can specify their own path optical properties file by
+sim.physics_manager.optical_properties_file = PATH_TO_FILE
+# By default, Gate uses the file opengate/data/OpticalProperties.xml
+```
 
 ***
-Remember the Hackathon in Feb 2024 : https://indico.in2p3.fr/event/30972/overview
-Next Opengate scientific meeting : May 2024 (to be announced)
+Remember the Hackathon in Feb 2024: https://indico.in2p3.fr/event/30972/overview
+Next Opengate scientific meeting: May 2024 (to be announced)
 
 As always, your feedback is crucial to us. Please don't hesitate to reach out with any questions, suggestions, or comments.  
 Thank you for your continued support and contributions. 
+
+Happy Christmas to all!
 2023/12/22
 
