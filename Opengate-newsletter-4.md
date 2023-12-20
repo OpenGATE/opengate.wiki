@@ -15,6 +15,8 @@ Some recent changes:
 
 ### Focus on Optical Physics
 
+(Kudos to all the UCDavis team: Guneet, Carlotta and Emilie)
+
 Like previous versions, Gate 10 now can run optical simulations. You can find an example in [test013](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test013_phys_lists_6.py)
 
 To include optical processes in the simulation, the user can explicitly enable them with the following code: 
@@ -41,6 +43,8 @@ To enable Optical physics, material property tables must be stored separately fr
 sim.physics_manager.optical_properties_file = PATH_TO_FILE
 # By default, Gate uses the file opengate/data/OpticalProperties.xml
 ```
+
+As optical photons (scintillation and Cherenkov photons) largely determine the performance of conventional PET and SPECT detectors (energy resolution, sensitivity, timing resolution, spatial resolution), properly simulating their creation and transport within the detector is important to users who work on optimizing detector design or improving the system performance. 
 
 ***
 Remember the Hackathon in Feb 2024: https://indico.in2p3.fr/event/30972/overview
