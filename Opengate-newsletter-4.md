@@ -17,15 +17,17 @@ Some recent changes:
 
 (Kudos to all the UCDavis team: Guneet, Carlotta and Emilie)
 
-Like previous versions, Gate 10 now can run optical simulations. You can find an example in [test013](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test013_phys_lists_6.py)
+Like previous versions, Gate 10 can now run optical simulations. You can find an example in [test013](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test013_phys_lists_6.py)
 
-To include optical processes in the simulation, the user can explicitly enable them with the following code: 
+Geant4 bundles optical processes in a “physics constructor” called G4OpticalPhysics. To include optical processes in a GATE 10 simulation, users can explicitly enable them with the following code: 
+
 
 ```python
 sim.physics_manager.special_physics_constructors.G4OpticalPhysics = True
 ```
 
-It is important to note that merely including the G4OpticalPhysics physics list does not automatically activate the Cherenkov process. To generate Cherenkov photons, it’s necessary to set an appropriate electron physics cut in the relevant volume. Currently, setting the electron physics cut to 0.1 mm has been found effective:
+It’s important to note that merely including the G4OpticalPhysics physics list does not automatically activate the Cherenkov process. To generate Cherenkov photons, it’s necessary to set an appropriate production cut for electrons, either globally or in the volume where Cherenkov photons should be generated. We have done some tests and found an electron production  cut of 0.1 mm to be effective:
+
 
 ```python
 crystal = sim.add_volume("Box", "crystal")
@@ -36,7 +38,8 @@ crystal.set_production_cut("electron", 0.1 * mm)
 ```
 
 
-To enable Optical physics, material property tables must be stored separately from the material database. This separation allows for easier modification of properties without altering the material database itself. In Gate 10, a default file named `OpticalProperties.xml` is used, located in the `opengate/data` folder. Users can specify a custom file by using:
+Optical physics rely on material specific properties  which are stored in a file separate from the material database file. This separation allows for easier modification of optical properties without altering the material database. GATE 10 uses a default file named “OpticalProperties.xml”, located in the opengate/data/ folder. Please have a look at that file if you want to know its structure. Users can alternatively specify a custom file via:
+
 
 ```python
 # Users can specify their own path optical properties file by
