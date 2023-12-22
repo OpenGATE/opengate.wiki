@@ -19,6 +19,7 @@
 * Retrieving repeated volumes of detailed information (position etc), once built. Important for PET design
 * ~~Consolidate subprocess system: handle subprocessing in Simulation class (rather than engine)~~
 * Material manager: unified way to create/read/define materials
+* ~~dynamic~~ [#319](https://github.com/OpenGATE/opengate/pull/319)
 
 
 ## Consolidate refactored volumes
