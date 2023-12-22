@@ -12,7 +12,7 @@
 * Refactor sources
 * Refactor actors
 * Dose actor revisited: 
-  - MT with lock (array of lock?), ~~or semaphore?~~(checked: not good for protecting shared resources) or one dose map per thread (+merge)?
+  - MT with lock (array of lock?), ~~or semaphore?~~(checked: not good for protecting shared resources) or one dose map per thread (+merge)? NK: I would look into the « combinable » class from the TBB library. Seems quite spot on for us. 
   - inheritance: DoseActor LETActor FluenceActor etc
 * Notes on MT/images: 
   - https://stackoverflow.com/questions/32634995/how-can-i-lock-a-mutex-for-an-element-in-the-array-not-for-the-complete-array
