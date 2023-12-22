@@ -12,8 +12,11 @@
 * Refactor sources
 * Refactor actors
 * Dose actor revisited: 
-  - MT with lock (array of lock?), or semaphore? or one dose map per thread (+merge)?  
+  - MT with lock (array of lock?), ~~or semaphore?~~(checked: not good for protecting shared resources) or one dose map per thread (+merge)?
   - inheritance: DoseActor LETActor FluenceActor etc
+* Notes on MT/images: 
+  - https://stackoverflow.com/questions/32634995/how-can-i-lock-a-mutex-for-an-element-in-the-array-not-for-the-complete-array
+  - https://stackoverflow.com/questions/34519/what-is-a-semaphore
 * Update MT with windows(wait PR json) 
 * ~~Consolidate: Simulation user API and rename geometry_manager~~
 * Retrieving repeated volumes of detailed information (position etc), once built. Important for PET design
