@@ -11,7 +11,9 @@
 * materials issue [#282](https://github.com/OpenGATE/opengate/issues/282)
 * Refactor sources
 * Refactor actors
-* Dose actor revisited: MT with lock (array of lock?), or semaphore? or one dose map per thread (+merge)?  
+* Dose actor revisited: 
+  - MT with lock (array of lock?), or semaphore? or one dose map per thread (+merge)?  
+  - inheritance: DoseActor LETActor FluenceActor etc
 * Update MT with windows(wait PR json) 
 * ~~Consolidate: Simulation user API and rename geometry_manager~~
 * Retrieving repeated volumes of detailed information (position etc), once built. Important for PET design
