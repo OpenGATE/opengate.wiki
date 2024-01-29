@@ -17,7 +17,7 @@ I often refer to the tests that can be used as examples, but this is not always 
 
 This "old chap" actor, designed almost 15 years ago has been ported to Gate10. The main structure is still the same: providing a volume (it could be a plane, a box, or any regular shape), this scorer stores information about every "particle first step" occurring in the volume. The output is stored in a conventional root file with one single tree named "PhaseSpace" and several branches according to the user's choice. What is new in Gate10 is the possibility to easily select the information that will be stored as branches, e.g. the energy, the position, the time, etc. The names of the possible information follow Geant4 names. The full list can be seen in the [documentation](https://opengate-python.readthedocs.io/en/latest/user_guide.html#phasespaceactor), or the [source code](https://github.com/OpenGATE/opengate/blob/master/core/opengate_core/opengate_lib/digitizer/GateDigiAttributeList.cpp). 
 
-There is also a filter mechanism that allows to store some types of particles only, or to prevent some others types to be stored, see for example [test023](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test023_filters_attribute_bool.py). 
+There is also a filter mechanism that allows to store some types of particles only, or to prevent some other types to be stored, see for example [test023](https://github.com/OpenGATE/opengate/blob/master/opengate/tests/src/test023_filters_attribute_bool.py). 
 
 The code below shows you a simple phase space actor example. 
 
