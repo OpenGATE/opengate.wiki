@@ -7,4 +7,6 @@
 - test058_iec_six_spheres: OK (need filters!)
 - test056, test057: OK
 - test054_parallel_geometry.py : BUG
-- test053: OK
+- test053, test052, test051: OK
+- test050_let_actor_letd_mt: BUG
+- test049: OK
