@@ -10,3 +10,6 @@
 - test053, test052, test051: OK
 - test050_let_actor_letd_mt: BUG
 - test049, test048, test047: OK (even with gan + torch)
+- test046: OK
+- test045: no more relevant
+- test044: OK
