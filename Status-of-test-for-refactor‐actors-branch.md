@@ -1,16 +1,16 @@
 **Status**
 
 - test074 to test059: OK, except the ones below
-- test071_test_operator_*_splitting.py: BUG
-- test062_apply_g4_cmds.py: OK but not possible to sim.run(False) followed by sim.run(True) while it should be
-- test058: BUG, still relevant ??
-- test058_iec_six_spheres: OK (need filters!)
+- test071_test_operator_*_splitting.py: **BUG**⛔️
+- test062_apply_g4_cmds.py: OK ⚠️ but not possible to sim.run(False) followed by sim.run(True) while it should be
+- test058: **BUG**⛔️ still relevant ??
+- test058_iec_six_spheres: OK (⚠️ need filters!)
 - test056, test057: OK
-- test054_parallel_geometry.py : BUG
+- test054_parallel_geometry.py : **BUG**⛔️
 - test053, test052, test051: OK
-- test050_let_actor_letd_mt: BUG
+- test050_let_actor_letd_mt: **BUG**⛔️
 - test049, test048, test047: OK (even with gan + torch)
 - test046: OK
-- test045: no more relevant
+- test045: ⚠️ no more relevant
 - test044: OK
 - test043: OK
