@@ -15,3 +15,4 @@
 - test044, test043, test042: OK
 - test041: OK ⚠️ except test041_dose_actor_mt_standard_error_of_mean.py, still relevant ? WARNING : need to compute density image on cpp side
 - test040: OK (merge #441)
+- test039: OK
