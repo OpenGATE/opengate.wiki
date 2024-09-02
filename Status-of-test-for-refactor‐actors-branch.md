@@ -12,5 +12,5 @@
 - test049, test048, test047: OK (even with gan + torch)
 - test046: OK
 - test045: ⚠️ no more relevant
-- test044: OK
-- test043: OK
+- test044, test043, test042: OK
+- test041: OK ⚠️ except test041_dose_actor_mt_standard_error_of_mean.py, still relevant ? WARNING : need to compute density image on cpp side
