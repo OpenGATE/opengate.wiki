@@ -17,4 +17,4 @@
 - test040: OK (merge #441). ⚠️ ./test040_gan_phsp_pet_gan.py dont work with spawn_proc, while should. 
 - test039-31: OK
 - test030: **BUG**⛔️, maybe the first step of the dynamic param is not ok ?
-- test029-20: OK
+- test029-01: OK 
