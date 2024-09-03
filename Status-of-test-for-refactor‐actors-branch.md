@@ -16,3 +16,4 @@
 - test041: OK ⚠️ except test041_dose_actor_mt_standard_error_of_mean.py, still relevant ? WARNING : need to compute density image on cpp side
 - test040: OK (merge #441). ⚠️ ./test040_gan_phsp_pet_gan.py dont work with spawn_proc, while should. 
 - test039: OK
+- test038: OK
